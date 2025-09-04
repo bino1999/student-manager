@@ -1,0 +1,26 @@
+.edit-popup {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  min-width: 350px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+label {
+  display: block;
+  margin-top: 1rem;
+}
+input, select {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.actions {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: flex-end;
+}
+.actions button {
+  margin-left: 1rem;
+}

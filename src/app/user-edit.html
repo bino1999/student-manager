@@ -1,0 +1,27 @@
+<div class="edit-popup">
+  <form [formGroup]="userForm" (ngSubmit)="submit()">
+    <h3>{{ isNewUser() ? 'Add User' : 'Edit User' }}</h3>
+    <label>First Name</label>
+    <input formControlName="firstName" />
+    <label>Last Name</label>
+    <input formControlName="lastName" />
+    <label>Email</label>
+    <input formControlName="email" type="email" />
+    <label>Password</label>
+    <input formControlName="password" type="password" [required]="isNewUser()" />
+    <label>Date of Birth</label>
+    <input formControlName="dateofBirth" type="date" />
+    <label>Role</label>
+    <select formControlName="roleType">
+      <option *ngFor="let r of roles" [value]="r.roleID">{{ r.roleName }}</option>
+    </select>
+    <label>Status</label>
+    <select formControlName="status">
+      <option *ngFor="let s of statuses" [value]="s.statusID">{{ s.statusName }}</option>
+    </select>
+    <div class="actions">
+      <button type="submit" [disabled]="userForm.invalid">Save</button>
+      <button type="button" (click)="close.emit()">Cancel</button>
+    </div>
+  </form>
+</div>
